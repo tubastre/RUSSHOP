@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUSSHOP - Loja de Tênis</title>
+    <!-- Importando o CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="#inicio" class="logo">RUSSHOP</a>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#quem-somos">Quem Somos</a></li>
+                    <li><a href="#busca">Busca</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#cadastro">Cadastro</a></li>
+                    <li><a href="#pedidos">Pedidos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>Bem-vindo à RUSSHOP</h1>
+        <p>A melhor loja de tênis do Brasil!</p>
+        <a href="#produtos" class="btn">Ver Produtos</a>
+    </section>
+
+    <section id="quem-somos" class="about">
+        <h2>Quem Somos</h2>
+        <p>A RUSSHOP é uma loja dedicada a oferecer os melhores tênis do mercado, com qualidade e conforto para todos os estilos.</p>
+    </section>
+
+    <!-- BUSCA CENTRALIZADA -->
+    <section id="busca" class="search">
+        <h2>Busca de Produtos</h2>
+        <input class="search-input" type="text" placeholder="Buscar produtos..." />
+    </section>
+
+    <section id="produtos">
+        <h2 class="section-title">Nossos Produtos</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="01.jpeg" alt="Tênis 1">
+                <div class="product-info">
+                    <h3 class="product-title">Tênis Modelo 1</h3>
+                    <p class="product-price">R$ 199,99</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="02.jpeg" alt="Tênis 2">
+                <div class="product-info">
+                    <h3 class="product-title">Tênis Modelo 2</h3>
+                    <p class="product-price">R$ 249,99</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="03.jpg" alt="Tênis 3">
+                <div class="product-info">
+                    <h3 class="product-title">Tênis Modelo 3</h3>
+                    <p class="product-price">R$ 299,99</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="04.jpg" alt="Tênis 4">
+                <div class="product-info">
+                    <h3 class="product-title">Tênis Modelo 4</h3>
+                    <p class="product-price">R$ 349,99</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="05.webp" alt="Tênis 5">
+                <div class="product-info">
+                    <h3 class="product-title">Tênis Modelo 5</h3>
+                    <p class="product-price">R$ 379,99</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="06.jpg" alt="Tênis 6">
+                <div class="product-info">
+                    <h3 class="product-title">Tênis Modelo 6</h3>
+                    <p class="product-price">R$ 409,99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <h2>Contato</h2>
+        <div class="contact-form">
+            <form>
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="cadastro" class="register">
+        <h2>Cadastro</h2>
+        <div class="register-form">
+            <form>
+                <div class="form-group">
+                    <label for="reg-name">Nome:</label>
+                    <input type="text" id="reg-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Senha:</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Cadastrar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="pedidos" class="orders">
+        <h2>Meus Pedidos</h2>
+        <div class="order-list">
+            <div class="order-item">
+                <span>Tênis Modelo 1</span>
+                <span>R$ 199,99</span>
+            </div>
+            <div class="order-item">
+                <span>Tênis Modelo 2</span>
+                <span>R$ 249,99</span>
+            </div>
+            <div class="order-item">
+                <span>Tênis Modelo 3</span>
+                <span>R$ 299,99</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 RUSSHOP. Todos os direitos reservados.</p>
+            <p><a href="#inicio">Voltar ao topo</a></p>
+        </div>
+    </footer>
+</body>
+</html>
